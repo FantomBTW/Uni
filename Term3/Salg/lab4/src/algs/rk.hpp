@@ -35,7 +35,7 @@ void rk(const char* key, const char* text, int q){
                     break;
             }
             if (j == keylen)
-                std::cout << "key at " << i << std::endl;
+                std::cout << "fished at " << i << std::endl;
         }
         //Calculate next hash
         if (i < textlen - keylen){
