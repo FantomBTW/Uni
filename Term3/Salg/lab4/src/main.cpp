@@ -2,11 +2,14 @@
 #include "./algs/rk.hpp"
 #include "./algs/kmp.hpp"
 #include "./algs/bm.hpp"
+#include "./algs/corasik.hpp"
 
 int main(){
     std::cout << "hello strings" << std::endl;
 
     char* key = "AGAP";
+    char* keys[] = {(char*)"AGAP", (char*)"PAP"};
+
     char* text = "AG APAPAPAPAGAPAP";
     int q = 101;
 
@@ -26,5 +29,9 @@ int main(){
 
     std::cout << "test Mew" << std::endl;
     bouyerMeow(key, text);
+    std::cout << "\n";
+
+    std::cout << "test fish" << std::endl;
+    ahoCorasick(keys, 2, text);
     std::cout << "\n";
 }
